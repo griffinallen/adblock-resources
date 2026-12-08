@@ -1,5 +1,13 @@
 [
     {
+        "name": "ampconsent-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "ampconsent-reject-unblock.js"
+    },
+    {
         "name": "async-sugarcoat-04394153a7ce417b88e3fe1790a4e6a269bfebe5.js",
         "aliases": [],
         "kind": {
@@ -72,6 +80,14 @@
         "resourcePath": "brave-youtube-navigation-fix.js"
     },
     {
+        "name": "brave-youtube-playback-speed-fix.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "brave-youtube-playback-speed-fix.js"
+    },
+    {
         "name": "brave-youtube-theater-fix.js",
         "aliases": [],
         "kind": {
@@ -88,14 +104,6 @@
         "resourcePath": "brave-yt-sabr-fix.js"
     },
     {
-        "name": "brave-youtube-playback-speed-fix.js",
-        "aliases": [],
-        "kind": {
-            "mime": "application/javascript"
-        },
-        "resourcePath": "brave-youtube-playback-speed-fix.js"
-    },
-    {
         "name": "de-amp.js",
         "aliases": [],
         "kind": {
@@ -104,12 +112,116 @@
         "resourcePath": "de-amp.js"
     },
     {
+        "name": "didomi-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "didomi-reject.js"
+    },
+    {
+        "name": "fundingchoices-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "fundingchoices-reject.js"
+    },
+    {
+        "name": "inmobi-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "inmobi-reject.js"
+    },
+    {
+        "name": "iubenda-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "iubenda-reject-unblock.js"
+    },
+    {
+        "name": "ketch-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "ketch-reject-unblock.js"
+    },
+    {
+        "name": "onetrust-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "onetrust-reject-unblock.js"
+    },
+    {
+        "name": "osano-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "osano-reject.js"
+    },
+    {
+        "name": "pubtech-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "pubtech-reject.js"
+    },
+    {
+        "name": "securiti-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "securiti-reject.js"
+    },
+    {
+        "name": "sourcepoint-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "sourcepoint-reject.js"
+    },
+    {
+        "name": "tarteaucitron-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "tarteaucitron-reject-unblock.js"
+    },
+    {
+        "name": "termly-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "termly-reject.js"
+    },
+    {
         "name": "touch-fix.js",
         "aliases": [],
         "kind": {
             "mime": "application/javascript"
         },
         "resourcePath": "touch-fix.js"
+    },
+    {
+        "name": "transcend-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "transcend-reject.js"
     },
     {
         "name": "trusted_types.js",
@@ -134,5 +246,29 @@
             "mime": "application/javascript"
         },
         "resourcePath": "video-swap-new-ublock-origin.js"
+    },
+    {
+        "name": "webtoffee-reject-unblock.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "webtoffee-reject-unblock.js"
+    },
+    {
+        "name": "zdconsent-accept.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "zdconsent-accept.js"
+    },
+    {
+        "name": "zdconsent-reject.js",
+        "aliases": [],
+        "kind": {
+            "mime": "application/javascript"
+        },
+        "resourcePath": "zdconsent-reject.js"
     }
 ]
